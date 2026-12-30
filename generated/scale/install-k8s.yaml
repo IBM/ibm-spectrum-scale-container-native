@@ -9312,9 +9312,9 @@ data:
     apiVersion: scale.spectrum.ibm.com/v1alpha1
     kind: ClusterManagerConfig
     images:
-      coreDME: cp.icr.io/cp/gpfs/data-management/ibm-spectrum-scale-daemon@sha256:1bd8a8a28e3e6debce2970df4025baa912034f72a01b63ea87dc23ab7637f427
-      coreDAE: cp.icr.io/cp/gpfs/data-access/ibm-spectrum-scale-daemon@sha256:3fc33c7b6a05f149b0d6c96aa80f4104ab9321d93bb709b1eb546593cfc35f47
-      coreInit: cp.icr.io/cp/gpfs/ibm-spectrum-scale-core-init@sha256:551b427af85ea4d046ff616d668dbe6edf91aaa9bcb770bc2d54986c64da493c
+      coreDME: cp.icr.io/cp/gpfs/data-management/ibm-spectrum-scale-daemon@sha256:6e08372482b81220dc9a42daada84ed7434989adf815d95eac474a9853f03987
+      coreDAE: cp.icr.io/cp/gpfs/data-access/ibm-spectrum-scale-daemon@sha256:e1d8a63792b0354eb46eb9799f9b921166080fe46a1c4fac1cbfada2cfe00a24
+      coreInit: cp.icr.io/cp/gpfs/ibm-spectrum-scale-core-init@sha256:eb796b16d8caae2034cc893d93536f3bd8de9ef02e89c36ea4fcd36a173384c6
       gui: cp.icr.io/cp/gpfs/ibm-spectrum-scale-gui@sha256:b4367111125f86a2a9a484532c731defab3c6fe10756454e26bb37e813ffd42f
       postgres: cp.icr.io/cp/gpfs/postgres@sha256:996d0920e4ff9df1fc19dacb904492f3c1ec0ec1cc338f0ad7123be7731c5f5e
       logs: cp.icr.io/cp/gpfs/ibm-spectrum-scale-logs@sha256:5f7b922121869c95553f48a72b09082530d85bd7cb4f2b709989b7ee32e70035
@@ -9329,7 +9329,7 @@ data:
       csiLivenessprobe: cp.icr.io/cp/gpfs/csi/livenessprobe@sha256:19f2cf2f40e1987c7943945deca5f65cd4e4bf5cc0657fc78a5df131861578e8
       csiNodeRegistrar: cp.icr.io/cp/gpfs/csi/csi-node-driver-registrar@sha256:b7fefd08651f00ac4df1a196ed4c621c2451fbb899297fe9fad9e36c667af0c0
       csiResizer: cp.icr.io/cp/gpfs/csi/csi-resizer@sha256:ea1d25e23479000c7e8eeb92d827df66258df4e482ca054c5e7ce3fc0f5c41a5
-      csiDriver: cp.icr.io/cp/gpfs/csi/ibm-spectrum-scale-csi-driver@sha256:e1b4d31a6329489133917b5848ad76a99b4716c65e47eaad92abbba34141be2e
+      csiDriver: cp.icr.io/cp/gpfs/csi/ibm-spectrum-scale-csi-driver@sha256:cb187cd240f175932f623bdc03b3c5b7b0a95f11d0ab692cce7bcf24e7c2a7ec
     corePodConfig:
       createCorePodDisruptionBudget: true
       moveQuorumIfPodEvictedBy:
@@ -9365,7 +9365,7 @@ metadata:
   labels:
     app.kubernetes.io/instance: ibm-spectrum-scale
     app.kubernetes.io/name: operator
-    app.kubernetes.io/version: v6.0.1.2
+    app.kubernetes.io/version: v6.0.1.2.1
     control-plane: controller-manager
   name: ibm-spectrum-scale-controller-manager
   namespace: ibm-spectrum-scale
@@ -9381,7 +9381,7 @@ spec:
       labels:
         app.kubernetes.io/instance: ibm-spectrum-scale
         app.kubernetes.io/name: operator
-        app.kubernetes.io/version: v6.0.1.2
+        app.kubernetes.io/version: v6.0.1.2.1
         control-plane: controller-manager
     spec:
       affinity:
